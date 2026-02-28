@@ -3,7 +3,7 @@
     xmlns:sec="https://www.thymeleaf.org/thymeleaf-extras-springsecurity5" data-bs-theme="light">
 
 
-<head th:replace="fragments/header.html :: html-head(title='Boardgame Home')"></head>
+<head th:replace="fragments/header.html :: html-head(title='Nishath\'s Board game')"></head>
 
 <body>
     <nav th:replace="fragments/links :: nav.navigation-links"></nav>
@@ -11,7 +11,7 @@
     <main class="container">
         <div class="p-4 p-md-5 mb-4 text-center">
             <div class="container col-md-6">
-                <h1>Boardgame Lists</h1>
+                <h1>Nishath's Board game</h1>
 
                 <div id="error" class="error pt-3">
                     <div th:if="${userAddedMsg}">
